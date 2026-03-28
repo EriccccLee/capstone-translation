@@ -1,0 +1,152 @@
+:root {
+  --primary-color: #1a73e8;
+  --bg-color: #f8f9fa;
+  --card-bg: #ffffff;
+  --border-color: #dadce0;
+  --highlight-color: #e8f0fe;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: var(--bg-color);
+  margin: 0;
+  color: #3c4043;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.input-section {
+  background: var(--card-bg);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  margin-bottom: 30px;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 16px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:disabled {
+  background-color: #ccc;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.card.highlight {
+  border-color: var(--primary-color);
+  background-color: var(--highlight-color);
+}
+
+.result-box {
+  min-height: 150px;
+  padding: 16px;
+  background: #fff;
+  border: 1px dashed var(--border-color);
+  border-radius: 8px;
+  margin-bottom: 16px;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+.highlight-text {
+  background-color: #fff176;
+  color: #d32f2f;
+  font-weight: bold;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.placeholder-text {
+  color: #9aa0a6;
+  font-style: italic;
+}
+
+.agent-monitoring {
+  font-size: 13px;
+  background: #202124;
+  color: #81c995;
+  padding: 12px;
+  border-radius: 6px;
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+}
+
+.agent-monitoring h4 {
+  margin-top: 0;
+  color: #fff;
+  border-bottom: 1px solid #3c4043;
+  padding-bottom: 4px;
+}
+
+.agent-monitoring ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hitl-section {
+  margin-top: 40px;
+  padding: 24px;
+  background: #fef7e0;
+  border-radius: 12px;
+  border: 1px solid #fce8b2;
+}
+
+.feedback-input {
+  background: white;
+  margin-bottom: 16px;
+}
+
+.evolve-btn {
+  background-color: #e67e22;
+  width: 100%;
+}

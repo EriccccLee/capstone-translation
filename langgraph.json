@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "langgraph",
+    "langchain-core",
+    "langchain-anthropic",
+    "python-dotenv"
+  ],
+  "graphs": {
+    "translation": "./translation_workflow.py:app"
+  },
+  "env": ".env"
+}
