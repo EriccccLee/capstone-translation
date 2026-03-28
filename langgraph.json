@@ -2,7 +2,10 @@
   "dependencies": [
     "langgraph",
     "langchain-core",
-    "langchain-anthropic",
+    "langchain-google-vertexai",
+    "google-cloud-discoveryengine",
+    "google-cloud-storage",
+    "pydantic",
     "python-dotenv"
   ],
   "graphs": {
